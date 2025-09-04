@@ -1,0 +1,10 @@
+# Ignore the .pt file
+knm_560.pt
+
+# Ignore the output folder
+output_folder/
+
+# Ignore the myenv folder
+myenv/
+
+indic_nlp_resources/
